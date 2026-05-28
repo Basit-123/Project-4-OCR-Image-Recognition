@@ -1,0 +1,5 @@
+# DecodeLabs - Project 4 Requirements
+pytesseract
+opencv-python
+pillow
+numpy
